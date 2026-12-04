@@ -1,0 +1,29 @@
+name: Python Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run reference benchmark
+        run: python evaluator.py --reference --output reference_report.json
+      - name: Assert all reference cases passed
+        run: python -c "import json; d=json.load(open('reference_report.json'))['overall']; assert d['tasks']==d['tasks_passed']==12 and d['test_cases']==d['test_cases_passed']==48, d; print('Verified 12/12 tasks and 48/48 reference cases')"

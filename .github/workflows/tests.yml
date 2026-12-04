@@ -27,3 +27,12 @@ jobs:
         run: python evaluator.py --reference --output reference_report.json
       - name: Assert all reference cases passed
         run: python -c "import json; d=json.load(open('reference_report.json'))['overall']; assert d['tasks']==d['tasks_passed']==12 and d['test_cases']==d['test_cases_passed']==48, d; print('Verified 12/12 tasks and 48/48 reference cases')"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify browser scoring and reports
+        run: node web/test.js
+      - name: Run deliberately buggy benchmark
+        run: python evaluator.py --demo --output report.json
+      - name: Verify recorded reports
+        run: python -c "import json; assert json.load(open('report.json')) == json.load(open('data/demo_report.json')); assert json.load(open('reference_report.json')) == json.load(open('data/reference_report.json'))"

@@ -1,5 +1,7 @@
 # Real-World Coding Agent Evaluation Lab
 
+[![Python Tests](https://github.com/vivekiitb2708/coding-agent-evaluation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/coding-agent-evaluation-lab/actions/workflows/tests.yml)
+
 AI-assisted educational benchmark for scoring trusted Python function submissions against explicit reference cases. Twelve original practice tasks cover implementation, debugging and business logic. This is a small synthetic benchmark, not a production coding-agent benchmark or live model integration.
 
 ## Quick start
@@ -40,3 +42,8 @@ Every task has four explicit test cases. The evaluator starts a fresh Python pro
 
 ## Limitations and contributions
 Tasks are small function-level examples, not real repository patches. Public tests are not hidden and may be memorized or overfit. No live model calls, code-generation agent, performance leaderboard, security sandbox, or empirical model comparison is included. The initial implementation, tasks and tests were generated with AI assistance; document your independent changes and manually validate reference cases. Do not claim independent authorship or professional client experience. Add larger multi-file tasks and private independently authored cases to improve the benchmark.
+
+
+## Continuous integration
+
+All 18 tests and 48 reference cases passed on both Windows and Ubuntu using Python 3.12. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.

@@ -1,5 +1,7 @@
 # Real-World Coding Agent Evaluation Lab
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_CodeLab-5146A4?style=for-the-badge)](https://vivekiitb2708.github.io/coding-agent-evaluation-lab/web/)
+
 [![Python Tests](https://github.com/vivekiitb2708/coding-agent-evaluation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/coding-agent-evaluation-lab/actions/workflows/tests.yml)
 
 AI-assisted educational benchmark for scoring trusted Python function submissions against explicit reference cases. Twelve original practice tasks cover implementation, debugging and business logic. This is a small synthetic benchmark, not a production coding-agent benchmark or live model integration.

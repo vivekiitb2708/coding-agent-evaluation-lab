@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.zip
+/report.json
+/reference_report.json
+/my_submissions.json
+.pytest_cache/
+.coverage

@@ -1,0 +1,23 @@
+test_case_count (test_lab.BenchmarkTests.test_case_count) ... ok
+test_categories (test_lab.BenchmarkTests.test_categories) ... ok
+test_count (test_lab.BenchmarkTests.test_count) ... ok
+test_demo (test_lab.BenchmarkTests.test_demo) ... ok
+test_exception (test_lab.BenchmarkTests.test_exception) ... ok
+test_invalid_submission (test_lab.BenchmarkTests.test_invalid_submission) ... ok
+test_missing (test_lab.BenchmarkTests.test_missing) ... ok
+test_output (test_lab.BenchmarkTests.test_output) ... ok
+test_pass (test_lab.BenchmarkTests.test_pass) ... ok
+test_prompts (test_lab.BenchmarkTests.test_prompts) ... ok
+test_reference (test_lab.BenchmarkTests.test_reference) ... ok
+test_reproducibility (test_lab.BenchmarkTests.test_reproducibility) ... ok
+test_syntax (test_lab.BenchmarkTests.test_syntax) ... ok
+test_timeout (test_lab.BenchmarkTests.test_timeout) ... ok
+test_type (test_lab.BenchmarkTests.test_type) ... ok
+test_unique (test_lab.BenchmarkTests.test_unique) ... ok
+test_unknown (test_lab.BenchmarkTests.test_unknown) ... ok
+test_wrong (test_lab.BenchmarkTests.test_wrong) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.036s
+
+OK

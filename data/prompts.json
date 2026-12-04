@@ -1,0 +1,86 @@
+[
+  {
+    "id": "task-001",
+    "name": "Stable deduplication",
+    "category": "implementation",
+    "prompt": "Implement solve(items): remove duplicates from a list of integers, preserving first occurrence. Return a list.",
+    "starter": "def solve(items):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-002",
+    "name": "Inclusive range filter",
+    "category": "debugging",
+    "prompt": "Fix solve(items, lo, hi): return values between lo and hi inclusive in original order.",
+    "starter": "def solve(items, lo, hi):\n    return [x for x in items if lo < x < hi]\n"
+  },
+  {
+    "id": "task-003",
+    "name": "Inventory aggregation",
+    "category": "business_logic",
+    "prompt": "Implement solve(rows): each row is [sku, quantity]; return a dictionary of total quantity per SKU.",
+    "starter": "def solve(rows):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-004",
+    "name": "Maximum subarray",
+    "category": "implementation",
+    "prompt": "Implement solve(items): maximum sum of a nonempty contiguous subarray; return 0 for an empty list.",
+    "starter": "def solve(items):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-005",
+    "name": "Binary search",
+    "category": "debugging",
+    "prompt": "Fix solve(items,target): sorted unique integers; return index or -1 if absent.",
+    "starter": "def solve(items,target):\n    lo,hi=0,len(items)-1\n    while lo<hi:\n        mid=(lo+hi)//2\n        if items[mid]==target: return mid\n        if items[mid]<target: lo=mid+1\n        else: hi=mid-1\n    return -1\n"
+  },
+  {
+    "id": "task-006",
+    "name": "Invoice totals",
+    "category": "business_logic",
+    "prompt": "Implement solve(rows): each row is [quantity, unit_price_cents, discount_cents_per_unit]; sum nonnegative discounted line totals in integer cents.",
+    "starter": "def solve(rows):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-007",
+    "name": "Word frequencies",
+    "category": "implementation",
+    "prompt": "Implement solve(text): split on whitespace, lowercase words, count occurrences; punctuation is retained.",
+    "starter": "def solve(text):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-008",
+    "name": "Rolling sum",
+    "category": "debugging",
+    "prompt": "Fix solve(items,k): list of sums of all contiguous windows of length k. Return [] when k<=0 or k>len(items).",
+    "starter": "def solve(items,k):\n    if k<=0 or k>len(items): return []\n    return [sum(items[i:i+k]) for i in range(len(items)-k)]\n"
+  },
+  {
+    "id": "task-009",
+    "name": "Merge intervals",
+    "category": "implementation",
+    "prompt": "Implement solve(intervals): merge overlapping or touching closed intervals; return sorted list of [start,end] pairs.",
+    "starter": "def solve(intervals):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-010",
+    "name": "Ledger reconciliation",
+    "category": "business_logic",
+    "prompt": "Implement solve(expected, actual): dictionaries of account -> integer cents; return nonzero actual minus expected balances, missing accounts treated as zero.",
+    "starter": "def solve(expected,actual):\n    raise NotImplementedError\n"
+  },
+  {
+    "id": "task-011",
+    "name": "Safe average",
+    "category": "debugging",
+    "prompt": "Fix solve(items): arithmetic mean; return None if empty.",
+    "starter": "def solve(items):\n    return sum(items)//len(items)\n"
+  },
+  {
+    "id": "task-012",
+    "name": "Top products",
+    "category": "business_logic",
+    "prompt": "Implement solve(counts,k): return up to k product IDs ordered by decreasing count, ties alphabetically. Return [] if k<=0.",
+    "starter": "def solve(counts,k):\n    raise NotImplementedError\n"
+  }
+]

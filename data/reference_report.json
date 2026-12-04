@@ -1,0 +1,183 @@
+{
+  "overall": {
+    "tasks": 12,
+    "tasks_passed": 12,
+    "task_accuracy": 1.0,
+    "test_cases": 48,
+    "test_cases_passed": 48,
+    "case_accuracy": 1.0,
+    "outcomes": {
+      "pass": 48
+    }
+  },
+  "by_category": {
+    "business_logic": {
+      "tasks": 4,
+      "tasks_passed": 4,
+      "task_accuracy": 1.0,
+      "test_cases": 16,
+      "test_cases_passed": 16,
+      "case_accuracy": 1.0,
+      "outcomes": {
+        "pass": 16
+      }
+    },
+    "debugging": {
+      "tasks": 4,
+      "tasks_passed": 4,
+      "task_accuracy": 1.0,
+      "test_cases": 16,
+      "test_cases_passed": 16,
+      "case_accuracy": 1.0,
+      "outcomes": {
+        "pass": 16
+      }
+    },
+    "implementation": {
+      "tasks": 4,
+      "tasks_passed": 4,
+      "task_accuracy": 1.0,
+      "test_cases": 16,
+      "test_cases_passed": 16,
+      "case_accuracy": 1.0,
+      "outcomes": {
+        "pass": 16
+      }
+    }
+  },
+  "tasks": [
+    {
+      "id": "task-001",
+      "category": "implementation",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-002",
+      "category": "debugging",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-003",
+      "category": "business_logic",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-004",
+      "category": "implementation",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-005",
+      "category": "debugging",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-006",
+      "category": "business_logic",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-007",
+      "category": "implementation",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-008",
+      "category": "debugging",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-009",
+      "category": "implementation",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-010",
+      "category": "business_logic",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-011",
+      "category": "debugging",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "id": "task-012",
+      "category": "business_logic",
+      "passed": true,
+      "outcomes": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ]
+    }
+  ],
+  "source": "reference solutions"
+}

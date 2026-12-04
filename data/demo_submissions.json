@@ -1,0 +1,14 @@
+{
+  "task-001": "def solve(items):\n    return list(dict.fromkeys(items))\n",
+  "task-002": "def solve(items, lo, hi):\n    return [x for x in items if lo < x < hi]\n",
+  "task-003": "def solve(rows):\n    out = {}\n    for sku, qty in rows:\n        out[sku] = out.get(sku, 0) + qty\n    return out\n",
+  "task-004": "def solve(items):\n    if not items: return 0\n    best = cur = items[0]\n    for x in items[1:]:\n        cur = max(x, cur + x)\n        best = max(best, cur)\n    return best\n",
+  "task-005": "def solve(items,target):\n    lo,hi=0,len(items)-1\n    while lo<hi:\n        mid=(lo+hi)//2\n        if items[mid]==target: return mid\n        if items[mid]<target: lo=mid+1\n        else: hi=mid-1\n    return -1\n",
+  "task-006": "def solve(rows):\n    return sum(q*max(0,p-d) for q,p,d in rows)\n",
+  "task-007": "def solve(text):\n    out={}\n    for word in text.lower().split(): out[word]=out.get(word,0)+1\n    return out\n",
+  "task-008": "def solve(items,k):\n    if k<=0 or k>len(items): return []\n    return [sum(items[i:i+k]) for i in range(len(items)-k)]\n",
+  "task-009": "def solve(intervals):\n    out=[]\n    for a,b in sorted(intervals):\n        if out and a<=out[-1][1]: out[-1][1]=max(out[-1][1],b)\n        else: out.append([a,b])\n    return out\n",
+  "task-010": "def solve(expected,actual):\n    return {k:actual.get(k,0)-expected.get(k,0) for k in expected.keys()|actual.keys() if actual.get(k,0)!=expected.get(k,0)}\n",
+  "task-011": "def solve(items):\n    return sum(items)//len(items)\n",
+  "task-012": "def solve(counts,k):\n    return sorted(counts,key=lambda x:(-counts[x],x))[:max(0,k)]\n"
+}
